@@ -200,9 +200,7 @@ D045 → 72.1%
 
 ## 📞 **Contact**
 
-**HARDIKKUMAR NANDANIYA**  
-[LinkedIn](https://www.linkedin.com/in/hardik-nandaniya-7104b8236/) | [hardik.nandaniya@example.com](mailto:hardiknandaniya811@gmail.com)
-
+mail:-khuvayash2@gmail.com
 **⭐ Star this repo if you found it useful!**
 
 ---
