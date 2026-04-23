@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.index
+*.json
+MSc(DS) - 2 Project Report Format - 2025-26 (1).pdf
